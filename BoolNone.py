@@ -1,6 +1,6 @@
 
 Flag = True
-print(Flag)
+print(Flag) 
 print(type(Flag))              #bool
 print(id(Flag))
 
